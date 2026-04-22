@@ -4,6 +4,7 @@
 **Author:** Fumio Miyata  
 **Date:** 2026年4月  
 **Repository:** [https://github.com/aikenkyu001/PoI_OCR](https://github.com/aikenkyu001/PoI_OCR)  
+**DOI:** [https://doi.org/10.5281/zenodo.19689520](https://doi.org/10.5281/zenodo.19689520)  
 
 ## **要旨（Abstract）**
 本研究は、PoI 理論に基づく物理的共鳴を用いた文字識別手法の初期的検証を行い、限られた文字集合に対して回転不変性や微細構造の識別に関する有望な傾向を確認した。提案手法は、画像から抽出したスケルトン構造をもとに、構造場 \(K\) と入力場 \(\Omega\) を構成し、両者の交換子ノルム、固有値スペクトル、量子化ランク、三体相互作用などからなる **PoI（Physics of Intelligence）共鳴スコア**を計算することで、文字間の幾何学的同一性を評価する。

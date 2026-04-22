@@ -1,5 +1,6 @@
 # PoI‑OCR: Geometric Character Recognition based on Physical Resonance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19689520.svg)](https://doi.org/10.5281/zenodo.19689520)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 **PoI‑OCR** (Physics‑of‑Intelligence Optical Character Recognition) is a novel, learning-free character recognition framework based on the **PoI Theory** (Miyata, 2026). Instead of statistical inference using deep neural networks, this approach identifies characters by measuring the **physical resonance** between a character's structural field ($K$) and an input field ($\Omega$).

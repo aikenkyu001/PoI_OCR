@@ -4,6 +4,7 @@
 
 全ての実験リソース（ソースコード、ログ、解析済み文献データ）は、以下の GitHub リポジトリで公開されている。
 **Repository:** [https://github.com/aikenkyu001/PoI_OCR](https://github.com/aikenkyu001/PoI_OCR)
+**DOI:** [https://doi.org/10.5281/zenodo.19689520](https://doi.org/10.5281/zenodo.19689520)
 
 ---
 
